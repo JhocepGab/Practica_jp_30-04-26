@@ -1,0 +1,10 @@
+C:\Users\UCC20410\source\repos\Prac_06_2026\Prac_06_2026\bin\Debug\Prac_06_2026.exe.config
+C:\Users\UCC20410\source\repos\Prac_06_2026\Prac_06_2026\bin\Debug\Prac_06_2026.exe
+C:\Users\UCC20410\source\repos\Prac_06_2026\Prac_06_2026\bin\Debug\Prac_06_2026.pdb
+C:\Users\UCC20410\source\repos\Prac_06_2026\Prac_06_2026\bin\Debug\Biblio.dll
+C:\Users\UCC20410\source\repos\Prac_06_2026\Prac_06_2026\bin\Debug\Biblio.pdb
+C:\Users\UCC20410\source\repos\Prac_06_2026\Prac_06_2026\obj\Debug\Prac_06_2026.csproj.AssemblyReference.cache
+C:\Users\UCC20410\source\repos\Prac_06_2026\Prac_06_2026\obj\Debug\Prac_06_2026.csproj.CoreCompileInputs.cache
+C:\Users\UCC20410\source\repos\Prac_06_2026\Prac_06_2026\obj\Debug\Prac_06_.02956AEC.Up2Date
+C:\Users\UCC20410\source\repos\Prac_06_2026\Prac_06_2026\obj\Debug\Prac_06_2026.exe
+C:\Users\UCC20410\source\repos\Prac_06_2026\Prac_06_2026\obj\Debug\Prac_06_2026.pdb
